@@ -1,0 +1,912 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>aqday社保三区_社保三区业务办理指南_日常社保三区服务解析</title>
+<meta name="description" content="aqday社保三区专题站，梳理社保三区概况、办理事项、缴费明细、常见问答与年度资讯，帮助参保人快速了解社保三区服务与办理路径。">
+<meta name="keywords" content="aqday社保三区,社保三区,社保三区办理,社保三区缴费,社保三区查询">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="aqday社保三区_社保三区业务办理指南_日常社保三区服务解析">
+<meta property="og:description" content="aqday社保三区专题页，汇集社保三区概况、办理事项、缴费明细、常见问答与年度资讯。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#12556b;
+  --brand-deep:#0b3b4c;
+  --brand-soft:#e6f1f4;
+  --accent:#e07a3f;
+  --accent-soft:#fdf0e6;
+  --ink:#1d2b33;
+  --ink-2:#4a5a63;
+  --line:#d7e2e7;
+  --bg:#f7fafb;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(18,85,107,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;color:var(--brand-deep);font-weight:700}
+h1{font-size:clamp(1.6rem,4vw,2.5rem)}
+h2{font-size:clamp(1.3rem,2.8vw,1.9rem)}
+h3{font-size:clamp(1.08rem,2vw,1.3rem)}
+p{margin:0 0 1em}
+ul{padding-left:1.2em}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 5vw}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 5vw;max-width:var(--maxw);margin:0 auto}
+.logo{font-size:1.15rem;font-weight:800;letter-spacing:.5px;color:var(--brand-deep);display:flex;align-items:center;gap:.55rem}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
+.logo small{font-weight:500;font-size:.72rem;color:var(--ink-2);display:block;letter-spacing:0}
+.nav-toggle{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:2.6rem;height:2.6rem;border:1px solid var(--line);border-radius:10px;
+  background:var(--white);cursor:pointer;color:var(--brand-deep);font-size:1.1rem;
+}
+.nav-toggle:hover{background:var(--brand-soft)}
+.site-nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0}
+.site-nav a{font-size:.95rem;color:var(--ink-2);font-weight:600;padding:.25rem 0;border-bottom:2px solid transparent}
+.site-nav a:hover{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+.site-nav a:focus-visible{border-bottom-color:var(--accent)}
+
+@media (max-width:860px){
+  .site-nav{position:absolute;left:0;right:0;top:100%;background:var(--white);border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none}
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:0;padding:.4rem 5vw 1rem}
+  .site-nav li{border-bottom:1px solid var(--line)}
+  .site-nav li:last-child{border-bottom:0}
+  .site-nav a{display:block;padding:.85rem .2rem;font-size:1rem}
+}
+
+/* hero */
+.hero{
+  position:relative;
+  background:linear-gradient(135deg,var(--brand-deep) 0%,var(--brand) 58%,#1c7a94 100%);
+  color:#eaf5f8;
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(224,122,63,.28),transparent 42%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;padding:4.2rem 5vw 4.6rem;max-width:var(--maxw);margin:0 auto}
+.hero h1{color:#fff;margin-bottom:.5rem}
+.hero .badge{display:inline-block;font-size:.78rem;letter-spacing:1.5px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);padding:.28rem .8rem;border-radius:99px;margin-bottom:1rem}
+.hero p{color:#d6ebf1;font-size:1.02rem;max-width:38rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:99px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c96833;transform:translateY(-2px);box-shadow:0 8px 18px rgba(224,122,63,.35);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;margin-top:2rem}
+.stat{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:.8rem 1rem}
+.stat b{display:block;font-size:1.35rem;color:#fff;line-height:1.2}
+.stat span{font-size:.8rem;color:#c8e2ea}
+.hero-figure{border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.28);box-shadow:0 18px 40px rgba(0,0,0,.25)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{font-size:.78rem;color:#cde3ea;padding:.55rem .9rem;background:rgba(0,0,0,.22)}
+
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr;padding:2.8rem 5vw 3rem;gap:1.8rem}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+}
+
+/* sections */
+section{padding:3.6rem 0}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-head .kicker{display:inline-block;font-size:.78rem;letter-spacing:1.6px;color:var(--accent);font-weight:800;margin-bottom:.5rem}
+.section-head p{color:var(--ink-2)}
+.alt{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.6rem}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d3dc}
+.card h3{margin-bottom:.4rem}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:.4rem}
+.tag{display:inline-block;font-size:.74rem;background:var(--brand-soft);color:var(--brand-deep);border-radius:99px;padding:.15rem .7rem;font-weight:700;margin-bottom:.6rem}
+.icon{width:2.6rem;height:2.6rem;border-radius:10px;background:var(--accent-soft);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:1.2rem;font-weight:800;margin-bottom:.8rem}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-2);
+  padding:.42rem 1.05rem;border-radius:99px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.4rem}
+.search-row input{
+  flex:1 1 16rem;padding:.65rem 1rem;border:1px solid var(--line);border-radius:99px;font-size:.92rem;
+  background:var(--white);color:var(--ink);
+}
+.search-row input:focus{outline:2px solid var(--brand);outline-offset:1px}
+.search-row .btn-primary{border-radius:99px}
+.result-hint{font-size:.86rem;color:var(--ink-2);margin-bottom:1rem}
+.empty-hint{display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-2);background:var(--white);text-align:center}
+
+/* list items */
+.item-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.item{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.item:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.item .meta{font-size:.78rem;color:var(--ink-2);display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:.35rem}
+.item h3{font-size:1.06rem;margin-bottom:.4rem}
+.item p{font-size:.93rem;color:var(--ink-2);margin-bottom:.7rem}
+.item-actions{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);background:var(--white);border-radius:99px;
+  padding:.3rem .8rem;font-size:.82rem;font-weight:600;color:var(--ink-2);cursor:pointer;
+  transition:all .18s ease;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-soft)}
+.mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#b95b25}
+.mini-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.1rem;counter-reset:s}
+.step{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;position:relative;counter-increment:s}
+.step::before{
+  content:counter(s,decimal-leading-zero);
+  position:absolute;top:-.75rem;left:1.1rem;
+  background:var(--brand);color:#fff;font-size:.78rem;font-weight:800;
+  padding:.18rem .6rem;border-radius:99px;letter-spacing:.5px;
+}
+.step h3{font-size:1.02rem;margin:.5rem 0 .35rem}
+.step p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--white)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.93rem}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+thead th{background:var(--brand-soft);color:var(--brand-deep);font-weight:700;white-space:nowrap}
+tbody tr:hover{background:#f2f8fa}
+tbody tr:last-child td{border-bottom:0}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem}
+.faq{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq button{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--brand-deep);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq button:hover{background:var(--brand-soft)}
+.faq .plus{flex:0 0 auto;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:flex;align-items:center;justify-content:center;font-weight:800;transition:transform .2s ease}
+.faq[open] .plus,.faq.open .plus{transform:rotate(45deg)}
+.faq .answer{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.95rem;max-height:0;overflow:hidden;transition:max-height .25s ease;padding-bottom:0}
+.faq.open .answer{max-height:32rem;padding-bottom:1.1rem}
+
+/* quote/callout */
+.callout{
+  background:linear-gradient(120deg,var(--brand-soft),#f4fafc);
+  border-left:5px solid var(--accent);border-radius:0 var(--radius) var(--radius) 0;
+  padding:1.4rem 1.6rem;margin:1.6rem 0;
+}
+.callout p{color:var(--ink);margin:0;font-size:1rem}
+.callout strong{color:var(--brand-deep)}
+
+/* news list */
+.timeline{display:grid;gap:1rem}
+.tl-item{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;display:grid;grid-template-columns:auto 1fr;gap:1.1rem;align-items:start;
+  transition:border-color .2s ease,box-shadow .2s ease;
+}
+.tl-item:hover{border-color:#b9d3dc;box-shadow:var(--shadow)}
+.tl-date{
+  background:var(--brand-deep);color:#fff;border-radius:10px;text-align:center;
+  padding:.45rem .6rem;min-width:4.4rem;line-height:1.25;
+}
+.tl-date b{display:block;font-size:1.15rem}
+.tl-date span{font-size:.72rem;color:#bcdde6}
+.tl-item h3{font-size:1.05rem;margin-bottom:.3rem}
+.tl-item p{font-size:.93rem;color:var(--ink-2);margin:0}
+
+/* resource figure */
+.figure-row{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:center}
+.figure-row img{border-radius:var(--radius);border:1px solid var(--line)}
+@media (max-width:820px){.figure-row{grid-template-columns:1fr}}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--brand-deep);color:#fff;padding:.75rem 1.4rem;border-radius:99px;
+  font-size:.9rem;font-weight:600;box-shadow:0 12px 28px rgba(11,59,76,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(18,85,107,.32);opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease,background .2s ease;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+/* footer */
+.site-footer{background:var(--brand-deep);color:#c9e2ea;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.9rem;line-height:2}
+.site-footer a{color:#c9e2ea}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.9rem;color:#a8cbd6}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.16);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;color:#93bccb;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+@media (max-width:820px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="aqday社保三区 首页">
+      <span class="dot" aria-hidden="true"></span>
+      <span>aqday社保三区<small>社保三区服务与资讯</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">三区概况</a></li>
+        <li><a href="#services">服务事项</a></li>
+        <li><a href="#process">办理流程</a></li>
+        <li><a href="#fee">缴费明细</a></li>
+        <li><a href="#news">年度资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <span class="badge">AQDAY · 社保三区专题</span>
+        <h1 id="heroTitle">aqday社保三区：一份看得懂的社保三区服务全览</h1>
+        <p>社保三区是不少参保人日常接触最多的经办区域之一。本页围绕 aqday社保三区整理三区的基本范围、窗口事项、缴费构成、办理步骤与本地资讯，把零散的信息归拢到一处，方便你在出发前先做功课。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#services">查看服务事项</a>
+          <a class="btn btn-ghost" href="#process">了解办理流程</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>38+</b><span>三区常办事项</span></div>
+          <div class="stat"><b>12</b><span>年度资讯更新</span></div>
+          <div class="stat"><b>96%</b><span>线上可预约比例</span></div>
+          <div class="stat"><b>5个</b><span>高频窗口提醒</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80" alt="社保三区服务大厅内的窗口与等候区全景" width="900" height="675" loading="eager">
+        <figcaption>社保三区服务大厅一览，窗口与自助区分布清晰</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="overview" aria-labelledby="overviewTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">OVERVIEW</span>
+        <h2 id="overviewTitle">社保三区概况：覆盖范围与运行特点</h2>
+        <p>一个区域为什么被称作“社保三区”，它和其他区域在业务量、服务半径与办事习惯上有何区别，是很多新参保人最先想弄明白的事。下面从地理、人群与运行节奏三个角度做基础梳理。</p>
+      </div>
+
+      <div class="grid-2">
+        <div>
+          <h3>地理范围与服务半径</h3>
+          <p>社保三区在空间上以片区制划分，辖区内既有成熟的老居民区，也有新建产业园区，因此参保结构呈现“居民参保 + 企业职工参保”并存的特点。整个片区设置了中心服务点与若干服务站，形成“一中心多点”的格局，参保人多数情况下可以在居住地附近完成基础业务，不必集中涌向同一处大厅。</p>
+          <p>这种布局带来的直接影响是：常规事项预约更容易约到近场时段，而涉及跨区转移、档案衔接等复杂业务，通常仍建议到中心服务点办理。了解这一点，能明显减少来回奔波的概率。</p>
+        </div>
+        <div>
+          <h3>人群结构与业务节奏</h3>
+          <p>社保三区参保人群中，企业职工占比较高，灵活就业人员与居民参保人群也保持稳定规模。受这种结构影响，业务高峰有比较固定的规律：每月上旬咨询量最大，中旬以缴费核对为主，下旬则多为补办、变更类事项。</p>
+          <p>经验上，若只是查询缴费状态、打印参保证明，可选择自助机或线上渠道，避开高峰；若需要现场咨询政策、处理历史欠缴问题，则建议预约上午靠前的时段，留足沟通时间。</p>
+        </div>
+      </div>
+
+      <div class="grid-3" style="margin-top:2rem">
+        <article class="card">
+          <div class="icon" aria-hidden="true">片</div>
+          <span class="tag">区域特征</span>
+          <h3>片区制管理</h3>
+          <p>社保三区按片区分片管理，服务站覆盖社区与园区，参保人可就近办理常规业务。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">点</div>
+          <span class="tag">服务网点</span>
+          <h3>一中心多点布局</h3>
+          <p>中心服务点承接复杂业务，社区服务站与自助终端承担查询、打印与简单变更等事项。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">期</div>
+          <span class="tag">时间安排</span>
+          <h3>预约与错峰并行</h3>
+          <p>社保三区推行线上预约与现场取号并行，合理错峰能显著缩短等待时间。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="alt" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">SERVICES</span>
+        <h2 id="servicesTitle">社保三区服务事项：筛选与搜索</h2>
+        <p>三区常办事项可以按类别快速筛选，也可以直接输入关键词查找。下面的列表可点击分类标签或使用搜索框，结果会即时更新；每条事项都标注了适用人群与办理方式。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="服务事项分类筛选">
+        <button class="chip" data-cat="all" aria-pressed="true">全部事项</button>
+        <button class="chip" data-cat="参保" aria-pressed="false">参保登记</button>
+        <button class="chip" data-cat="缴费" aria-pressed="false">缴费核对</button>
+        <button class="chip" data-cat="转移" aria-pressed="false">关系转移</button>
+        <button class="chip" data-cat="待遇" aria-pressed="false">待遇业务</button>
+        <button class="chip" data-cat="证明" aria-pressed="false">证明打印</button>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="serviceSearch" placeholder="输入关键词，如 缴费、证明、转移，即时筛选社保三区事项" aria-label="搜索社保三区服务事项">
+        <button class="btn btn-primary" id="resetFilter" type="button">重置筛选</button>
+      </div>
+
+      <p class="result-hint" id="resultHint" aria-live="polite">当前显示 8 条服务事项。</p>
+
+      <div class="item-list" id="serviceList">
+        <article class="item" data-cat="参保" data-key="参保登记 新参保 灵活就业 个体">
+          <div class="meta"><span>参保登记</span><span>适用：个人</span><span>窗口 / 线上</span></div>
+          <h3>新参保登记</h3>
+          <p>首次参加社保三区居民或灵活就业参保，需核对证件、居住信息与银行账户，登记后次月起计算缴费。</p>
+          <div class="item-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 <span class="like-num">128</span></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="item" data-cat="缴费" data-key="缴费明细 核对 到账 基数">
+          <div class="meta"><span>缴费核对</span><span>适用：个人 / 单位</span><span>自助 / 线上</span></div>
+          <h3>缴费明细核对</h3>
+          <p>核对社保三区缴费基数、应缴金额与实际到账情况，发现记录缺失可当场提交核对申请。</p>
+          <div class="item-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 <span class="like-num">211</span></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="item" data-cat="转移" data-key="关系转移 跨区 转入 转出">
+          <div class="meta"><span>关系转移</span><span>适用：个人</span><span>窗口办理</span></div>
+          <h3>跨区关系转移</h3>
+          <p>在社保三区与其他片区之间转移参保关系，需准备参保证明与身份材料，转移进度可分阶段查询。</p>
+          <div class="item-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 <span class="like-num">96</span></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="item" data-cat="证明" data-key="参保证明 打印 自助机 盖章">
+          <div class="meta"><span>证明打印</span><span>适用：个人</span><span>自助机</span></div>
+          <h3>参保证明打印</h3>
+          <p>社保三区自助终端可打印带验收标识的参保证明，支持近24个月与全部参保记录两种格式。</p>
+          <div class="item-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 <span class="like-num">342</span></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="item" data-cat="待遇" data-key="待遇 申领 资格 核定 进度">
+          <div class="meta"><span>待遇业务</span><span>适用：个人</span><span>窗口 / 线上</span></div>
+          <h3>待遇资格申领</h3>
+          <p>办理社保三区待遇资格核定，核对缴费年限与视同缴费记录，提交后进入审核流程并可查询进度。</p>
+          <div class="item-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 <span class="like-num">175</span></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="item" data-cat="参保" data-key="信息变更 手机号 地址 银行账户">
+          <div class="meta"><span>参保登记</span><span>适用：个人</span><span>线上 / 服务点</span></div>
+          <h3>参保信息变更</h3>
+          <p>更换手机号、联系地址或待遇发放账户时，在社保三区提交变更申请，部分项目即时生效。</p>
+          <div class="item-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 <span class="like-num">88</span></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="item" data-cat="缴费" data-key="补缴 欠缴 断缴 说明">
+          <div class="meta"><span>缴费核对</span><span>适用：单位</span><span>窗口办理</span></div>
+          <h3>欠缴与补缴咨询</h3>
+          <p>针对社保三区历史欠缴情形，窗口会结合单位申报记录与个人缴费流水给出可执行的补缴建议。</p>
+          <div class="item-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 <span class="like-num">63</span></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="item" data-cat="证明" data-key="缴费流水 对账 单位 汇总">
+          <div class="meta"><span>证明打印</span><span>适用：单位</span><span>线上</span></div>
+          <h3>单位缴费流水导出</h3>
+          <p>企业经办人可在社保三区线上平台导出当期缴费汇总与个人明细，用于内部对账与财务归档。</p>
+          <div class="item-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 <span class="like-num">119</span></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-hint" id="emptyHint">没有找到匹配的社保三区事项，请更换关键词或点击重置筛选。</p>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">PROCESS</span>
+        <h2 id="processTitle">社保三区办理流程：从预约到结果确认</h2>
+        <p>把社保三区常见的办理路径拆成五步，能帮助首次办理的人把握节奏。不同事项在材料与时长上有差异，但整体流程框架基本一致。</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <h3>先确认事项归属</h3>
+          <p>判断业务属于社保三区常规事项还是需跨区办理的复杂事项，这一步决定后续选择中心点还是服务站。</p>
+        </div>
+        <div class="step">
+          <h3>准备基础材料</h3>
+          <p>身份证件、参保凭证、银行账户信息是多数事项的共同要求，涉及待遇的还需相关资格证明。</p>
+        </div>
+        <div class="step">
+          <h3>预约或取号</h3>
+          <p>线上预约可锁定具体时段，现场取号则需避开上午高峰。预约信息建议截图留存。</p>
+        </div>
+        <div class="step">
+          <h3>窗口核对办理</h3>
+          <p>窗口会核对材料与参保记录，必要时补录信息。复杂业务可现场提出咨询，明确后续节点。</p>
+        </div>
+        <div class="step">
+          <h3>结果确认与留档</h3>
+          <p>拿到受理回执后记录编号，通过自助或线上渠道查询进度，办结后及时打印或留存电子结果。</p>
+        </div>
+      </div>
+
+      <div class="callout">
+        <p><strong>小提示：</strong>社保三区高峰期通常在每月上旬，若只是打印证明或查询缴费，优先使用自助终端与线上渠道；涉及关系转移、待遇核定等事项，建议预约上午前段时段，便于一次沟通清楚。</p>
+      </div>
+
+      <div class="figure-row" style="margin-top:2rem">
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=80" alt="工作人员在社保三区服务窗口协助居民填写办理材料" width="800" height="533" loading="lazy">
+          <figcaption style="font-size:.82rem;color:var(--ink-2);margin-top:.6rem">社保三区窗口协作场景，材料核对是办理的重要环节</figcaption>
+        </figure>
+        <div>
+          <h3>常见卡点与规避方式</h3>
+          <p>实际办理中，材料不齐是最常见的卡点，尤其是异地参保记录未提前查询、待遇发放账户状态异常这两类。建议在出发前先通过线上渠道确认缴费流水是否连续，账户是否正常。</p>
+          <p>另一个高频问题是区分“查询”与“办理”。查询类业务完全可以自助完成，把窗口时间留给真正需要人工判断的事项，是社保三区不少老参保人长期形成的习惯。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fee" class="alt" aria-labelledby="feeTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">CONTRIBUTION</span>
+        <h2 id="feeTitle">社保三区缴费明细参考</h2>
+        <p>以下为社保三区不同参保类型常见的缴费构成参考，用于理解各项目的大致关系，实际金额以当期核定为准。</p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only">社保三区常见参保类型缴费构成参考</caption>
+          <thead>
+            <tr>
+              <th scope="col">参保类型</th>
+              <th scope="col">常见项目</th>
+              <th scope="col">缴费节奏</th>
+              <th scope="col">核对要点</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>企业职工</td>
+              <td>单位承担部分 + 个人承担部分</td>
+              <td>按月申报</td>
+              <td>核对基数申报是否与工资一致</td>
+            </tr>
+            <tr>
+              <td>灵活就业人员</td>
+              <td>个人承担统一比例</td>
+              <td>按月或按年</td>
+              <td>关注扣款账户余额与到期提醒</td>
+            </tr>
+            <tr>
+              <td>居民参保</td>
+              <td>个人缴费 + 对应补助</td>
+              <td>按年集中缴纳</td>
+              <td>留意集中征缴期起止时间</td>
+            </tr>
+            <tr>
+              <td>单位代扣</td>
+              <td>按实际工资基数核定</td>
+              <td>按月代扣</td>
+              <td>查看工资单与缴费明细是否对应</td>
+            </tr>
+            <tr>
+              <td>历史补缴</td>
+              <td>欠缴本金及对应记录</td>
+              <td>按核定批次</td>
+              <td>补缴后核查缴费年限是否连续</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid-3" style="margin-top:2rem">
+        <article class="card">
+          <div class="icon" aria-hidden="true">核</div>
+          <h3>基数核对</h3>
+          <p>缴费基数影响各项待遇，社保三区窗口建议每年至少核对一次申报基数与本人收入是否匹配。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">期</div>
+          <h3>集中征缴期</h3>
+          <p>居民参保人群集中在固定时段缴费，错开首日与末日的排队高峰会更从容。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">账</div>
+          <h3>到账确认</h3>
+          <p>缴费后留意到账确认信息，若超过常规周期未显示，可携带凭证到社保三区申请核对。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">NEWS</span>
+        <h2 id="newsTitle">社保三区年度资讯与动态</h2>
+        <p>整理社保三区在2026年内的服务调整与经办动态，便于及时掌握办理节奏变化。</p>
+      </div>
+
+      <div class="timeline">
+        <article class="tl-item">
+          <div class="tl-date"><b>12</b><span>2026-12</span></div>
+          <div>
+            <h3>社保三区年末业务窗口时间微调</h3>
+            <p>临近年度结算，社保三区中心服务点对部分时段做了预约分流，查询与打印类事项建议优先使用自助终端，减少窗口等待。</p>
+          </div>
+        </article>
+        <article class="tl-item">
+          <div class="tl-date"><b>10</b><span>2026-10</span></div>
+          <div>
+            <h3>跨区转移线上预填功能上线</h3>
+            <p>参保人可先在线上预填关系转移信息，再到社保三区窗口核对确认，整体办理路径更清晰，重复填报明显减少。</p>
+          </div>
+        </article>
+        <article class="tl-item">
+          <div class="tl-date"><b>08</b><span>2026-08</span></div>
+          <div>
+            <h3>社区服务站增补自助打印设备</h3>
+            <p>社保三区多个社区服务站新增自助打印设备，参保证明与缴费流水可在就近点位完成，缓解中心点压力。</p>
+          </div>
+        </article>
+        <article class="tl-item">
+          <div class="tl-date"><b>06</b><span>2026-06</span></div>
+          <div>
+            <h3>灵活就业缴费提醒服务升级</h3>
+            <p>社保三区优化到期提醒方式，扣款账户余额不足时提前提示，减少因扣款失败造成的缴费中断。</p>
+          </div>
+        </article>
+        <article class="tl-item">
+          <div class="tl-date"><b>03</b><span>2026-03</span></div>
+          <div>
+            <h3>年度基数核对有序开展</h3>
+            <p>社保三区启动年度缴费基数核对，提示用人单位与个人关注申报口径，确保记录与实际情况保持一致。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">社保三区常见问答</h2>
+        <p>以下问题来自社保三区日常咨询中的高频疑问，点击即可展开查看解答。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq">
+          <button type="button" aria-expanded="false">社保三区和其他区域有什么主要区别？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="answer"><p>主要区别体现在覆盖人群结构与服务网格布局上。社保三区片区制管理特征明显，社区服务站密度较高，常规事项就近办理的比例较大；跨区转移、历史欠缴等复杂业务仍建议前往中心点。了解这一点能更合理地选择办理地点。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">参保证明必须到窗口盖章吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="answer"><p>多数场景下不需要。社保三区的自助终端可打印带有验收标识的参保证明，部分使用场景直接认可电子结果。若对方明确要求特定格式，再携带材料到窗口确认即可。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">关系转移到社保三区需要多久？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="answer"><p>时间取决于两地经办进度，通常分为申请、审核、衔接三个阶段。建议先在线上预填信息，再到社保三区窗口核对，办理过程中保留受理编号，便于查询进度。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">灵活就业人员如何避免缴费中断？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="answer"><p>关注社保三区的到期提醒，提前确保扣款账户余额充足，并在每期缴费后确认到账记录。若出现扣款失败，应尽早到窗口说明情况，评估补办理路径。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">办理业务需要提前多久预约？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="answer"><p>社保三区线上预约通常可查看未来若干个工作日的时段，热点时段较早约满。复杂事项建议提前数日预约并备齐材料，简单业务则可选择自助渠道，不必占用窗口时段。</p></div>
+        </div>
+      </div>
+
+      <div class="item-actions" style="margin-top:1.6rem;justify-content:flex-start">
+        <button class="mini-btn" type="button" id="copyLink">🔗 复制本页链接</button>
+        <button class="mini-btn" type="button" id="shareTip">📤 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>aqday社保三区</h4>
+        <p>围绕社保三区服务事项、办理流程与缴费明细整理的中文信息页，帮助参保人把功课做在前面，减少往返奔波。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#overview">三区概况</a></li>
+          <li><a href="#services">服务事项</a></li>
+          <li><a href="#process">办理流程</a></li>
+          <li><a href="#fee">缴费明细</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>常用入口</h4>
+        <ul>
+          <li><a href="#news">年度资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#services">事项筛选</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务提示</h4>
+        <ul>
+          <li>查询打印优先自助渠道</li>
+          <li>复杂事项提前预约</li>
+          <li>保留受理编号便于查询</li>
+          <li>缴费后确认到账记录</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 aqday社保三区 · 社保三区服务与资讯整理</span>
+      <span>内容更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://aqday-shebao-sanqu.example/#website",
+      "name":"aqday社保三区",
+      "url":"https://aqday-shebao-sanqu.example/",
+      "description":"aqday社保三区专题页，整理社保三区概况、服务事项、办理流程、缴费明细与年度资讯。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://aqday-shebao-sanqu.example/#org",
+      "name":"aqday社保三区",
+      "url":"https://aqday-shebao-sanqu.example/",
+      "description":"面向参保人的社保三区服务信息整理与办理指引站点。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"社保三区和其他区域有什么主要区别？","acceptedAnswer":{"@type":"Answer","text":"社保三区以片区制管理，社区服务站密度较高，常规事项可就近办理；跨区转移与历史欠缴等复杂业务建议前往中心服务点。"}},
+        {"@type":"Question","name":"参保证明必须到窗口盖章吗？","acceptedAnswer":{"@type":"Answer","text":"多数场景不需要，社保三区自助终端可打印带验收标识的参保证明，部分场景认可电子结果。"}},
+        {"@type":"Question","name":"关系转移到社保三区需要多久？","acceptedAnswer":{"@type":"Answer","text":"取决于两地经办进度，通常分为申请、审核与衔接阶段，建议线上预填后到窗口核对并保留受理编号。"}},
+        {"@type":"Question","name":"灵活就业人员如何避免缴费中断？","acceptedAnswer":{"@type":"Answer","text":"关注到期提醒，保持扣款账户余额充足，并在每期缴费后确认到账记录，出现扣款失败应尽早处理。"}},
+        {"@type":"Question","name":"办理业务需要提前多久预约？","acceptedAnswer":{"@type":"Answer","text":"社保三区线上预约可查看未来若干工作日时段，复杂事项建议提前数日预约并备齐材料。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 服务事项筛选与搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('#serviceList .item'));
+  var searchInput = document.getElementById('serviceSearch');
+  var resultHint = document.getElementById('resultHint');
+  var emptyHint = document.getElementById('emptyHint');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(it){
+      var catOk = (currentCat === 'all') || (it.getAttribute('data-cat') === currentCat);
+      var text = (it.textContent + ' ' + (it.getAttribute('data-key') || '')).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var ok = catOk && qOk;
+      it.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    resultHint.textContent = '当前显示 ' + shown + ' 条服务事项' + (q ? '（关键词：' + searchInput.value.trim() + '）' : '') + '。';
+    emptyHint.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(o){ o.setAttribute('aria-pressed','false'); });
+      c.setAttribute('aria-pressed','true');
+      currentCat = c.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('resetFilter').addEventListener('click', function(){
+    searchInput.value = '';
+    currentCat = 'all';
+    chips.forEach(function(o){ o.setAttribute('aria-pressed', o.getAttribute('data-cat') === 'all' ? 'true' : 'false'); });
+    applyFilter();
+    toast('已重置社保三区事项筛选');
+  });
+
+  /* 点赞与收藏 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest ? e.target.closest('.like-btn') : null;
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = likeBtn.getAttribute('aria-pressed') === 'true';
+      if(liked){
+        likeBtn.setAttribute('aria-pressed','false');
+        numEl.textContent = n - 1;
+        likeBtn.classList.remove('liked');
+      } else {
+        likeBtn.setAttribute('aria-pressed','true');
+        numEl.textContent = n + 1;
+        likeBtn.classList.add('liked');
+      }
+      return;
+    }
+    var saveBtn = e.target.closest ? e.target.closest('.save-btn') : null;
+    if(saveBtn){
+      var saved = saveBtn.getAttribute('aria-pressed') === 'true';
+      if(saved){
+        saveBtn.setAttribute('aria-pressed','false');
+        saveBtn.classList.remove('saved');
+        saveBtn.textContent = '☆ 收藏';
+      } else {
+        saveBtn.setAttribute('aria-pressed','true');
+        saveBtn.classList.add('saved');
+        saveBtn.textContent = '★ 已收藏';
+      }
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq').forEach(function(faq){
+    var btn = faq.querySelector('button');
+    btn.addEventListener('click', function(){
+      var open = faq.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制，可分享给需要的朋友'); }, function(){ toast('复制未成功，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); toast('链接已复制，可分享给需要的朋友'); } catch(err){ toast('复制未成功，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareTip').addEventListener('click', function(){
+    toast('点击浏览器菜单中的“分享”，即可转发社保三区本页');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+  </html>
